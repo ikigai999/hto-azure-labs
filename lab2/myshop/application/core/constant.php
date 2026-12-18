@@ -1,0 +1,1 @@
+<?phpdefine("dbhost", getenv("DB_HOST") ?: "localhost");define("dbuser", getenv("DB_USER") ?: "root");define("dbpass", getenv("DB_PASSWORD") !== false    ? getenv("DB_PASSWORD") : "");define("dbname", getenv("DB_NAME") ?: "myshop");?>

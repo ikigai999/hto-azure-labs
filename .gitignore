@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+PublishProfiles/
+# секрети
+appsettings.local.json
+local.settings.json
+.env
+# Office lock
+~$*
